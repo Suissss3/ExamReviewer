@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/questionBox"
+            android:hint="Enter Question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA"/>
+
+        <EditText
+            android:id="@+id/difficultyBox"
+            android:hint="Difficulty (Easy, Medium, Hard)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA"/>
+
+        <Spinner
+            android:id="@+id/typeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/spinner_bg"
+            android:popupBackground="#1A237E"/>
+
+        <EditText
+            android:id="@+id/answerBox"
+            android:hint="Correct Answer (For MCQ/Identification)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA"/>
+
+        <LinearLayout
+            android:id="@+id/mcqLayout"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:visibility="visible">
+
+            <EditText
+                android:id="@+id/optionA"
+                android:hint="Option A"
+                android:padding="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_bg"
+                android:textColor="#E0F7FA"
+                android:textColorHint="#80DEEA"/>
+
+            <EditText
+                android:id="@+id/optionB"
+                android:hint="Option B"
+                android:padding="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bg"
+                android:textColor="#E0F7FA"
+                android:textColorHint="#80DEEA"/>
+
+            <EditText
+                android:id="@+id/optionC"
+                android:hint="Option C"
+                android:padding="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bg"
+                android:textColor="#E0F7FA"
+                android:textColorHint="#80DEEA"/>
+
+            <EditText
+                android:id="@+id/optionD"
+                android:hint="Option D"
+                android:padding="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/edittext_bg"
+                android:textColor="#E0F7FA"
+                android:textColorHint="#80DEEA"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tfLayout"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:visibility="gone">
+
+            <TextView
+                android:text="Select True or False:"
+                android:textSize="16sp"
+                android:textColor="#BBDEFB"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <Spinner
+                android:id="@+id/tfSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/spinner_bg"
+                android:popupBackground="#1A237E"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/saveBtn"
+            android:text="Save Question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#2196F3"
+            android:foreground="?attr/selectableItemBackground"/>
+    </LinearLayout>
+</ScrollView>

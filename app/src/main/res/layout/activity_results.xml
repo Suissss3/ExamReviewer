@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg">
+
+    <!-- Score Title -->
+    <TextView
+        android:id="@+id/scoreText"
+        android:text="Score"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#BBDEFB"
+        android:layout_marginBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Results List -->
+    <ListView
+        android:id="@+id/resultsListView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#64B5F6"
+        android:dividerHeight="1dp"
+        android:listSelector="?attr/selectableItemBackground"/>
+</LinearLayout>

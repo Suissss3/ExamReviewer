@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Rev View</string>
+    <string-array name="subjects">
+        <item>Math</item>
+        <item>Science</item>
+        <item>English</item>
+    </string-array>
+
+    <string-array name="question_types">
+        <item>MCQ</item>
+        <item>TF</item>
+        <item>ID</item>
+    </string-array>
+
+    <string-array name="difficulty_levels">
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+    </string-array>
+
+</resources>

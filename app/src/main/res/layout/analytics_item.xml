@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="12dp"
+    android:orientation="vertical"
+    android:background="@drawable/edittext_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp">
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/emailText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="email@example.com"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#BBDEFB"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Correct answers -->
+    <TextView
+        android:id="@+id/correctText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Correct: 0/0"
+        android:textSize="15sp"
+        android:textColor="#E0F7FA"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Accuracy -->
+    <TextView
+        android:id="@+id/accuracyText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Accuracy: 0%"
+        android:textSize="15sp"
+        android:textColor="#E0F7FA"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Quizzes -->
+    <TextView
+        android:id="@+id/quizzesText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quizzes: 0"
+        android:textSize="15sp"
+        android:textColor="#E0F7FA"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Average Score -->
+    <TextView
+        android:id="@+id/avgScoreText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Avg Score: 0%"
+        android:textSize="15sp"
+        android:textColor="#E0F7FA"
+        android:layout_marginBottom="4dp"/>
+</LinearLayout>

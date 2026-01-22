@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Question input -->
+        <EditText
+            android:id="@+id/questionInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:padding="12dp"
+            android:hint="Enter question"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA" />
+
+        <!-- Subject label -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Subject"
+            android:textStyle="bold"
+            android:textColor="#BBDEFB"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Subject spinner -->
+        <Spinner
+            android:id="@+id/subjectSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="8dp"
+            android:entries="@array/subjects"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/spinner_bg"
+            android:popupBackground="#1A237E" />
+
+        <!-- Question type label -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Question Type"
+            android:textStyle="bold"
+            android:textColor="#BBDEFB"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Question type spinner -->
+        <Spinner
+            android:id="@+id/typeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="8dp"
+            android:entries="@array/question_types"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/spinner_bg"
+            android:popupBackground="#1A237E" />
+
+        <!-- Options -->
+        <EditText
+            android:id="@+id/optionA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:hint="Option A"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA" />
+
+        <EditText
+            android:id="@+id/optionB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:hint="Option B"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA" />
+
+        <EditText
+            android:id="@+id/optionC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:hint="Option C"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA" />
+
+        <EditText
+            android:id="@+id/optionD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:hint="Option D"
+            android:inputType="text"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA" />
+
+        <!-- Correct answer -->
+        <EditText
+            android:id="@+id/correctAnswerInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:hint="Correct Answer"
+            android:inputType="text"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#E0F7FA"
+            android:textColorHint="#80DEEA" />
+
+        <!-- Difficulty spinner -->
+        <Spinner
+            android:id="@+id/difficultySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="8dp"
+            android:entries="@array/difficulty_levels"
+            android:background="@drawable/spinner_bg"
+            android:popupBackground="#1A237E" />
+
+        <!-- Upload button -->
+        <Button
+            android:id="@+id/uploadBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:text="Upload Question"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#2196F3"
+            android:foreground="?attr/selectableItemBackground" />
+    </LinearLayout>
+</ScrollView>

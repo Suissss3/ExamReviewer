@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/bg">
+
+    <TextView
+        android:id="@+id/title"
+        android:text="Questions"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#BBDEFB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <ListView
+        android:id="@+id/questionList"
+        android:layout_below="@id/title"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/listview_border"/>
+
+    <Button
+        android:id="@+id/addQuestionBtn"
+        android:text="Add Question"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#2196F3"
+        android:foreground="?attr/selectableItemBackground"/>
+</RelativeLayout>

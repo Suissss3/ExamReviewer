@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg">
+
+    <!-- Section Title -->
+    <TextView
+        android:id="@+id/subjectTitle"
+        android:text="Select Subject"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#BBDEFB"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Subject List -->
+    <ListView
+        android:id="@+id/subjectListView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#64B5F6"
+        android:dividerHeight="1dp"
+        android:listSelector="?attr/selectableItemBackground"
+        android:cacheColorHint="@android:color/transparent"
+        android:background="@drawable/listview_border" />
+
+</LinearLayout>

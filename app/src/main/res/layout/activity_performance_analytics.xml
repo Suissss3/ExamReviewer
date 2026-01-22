@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="15dp"
+    android:background="@drawable/bg">
+
+    <ListView
+        android:id="@+id/analyticsList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#64B5F6"
+        android:dividerHeight="1dp"
+        android:listSelector="?attr/selectableItemBackground"
+        android:background="@drawable/listview_border"/>
+</RelativeLayout>
